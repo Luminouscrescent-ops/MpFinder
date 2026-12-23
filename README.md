@@ -14,14 +14,14 @@ Read Hypixel’s [Allowed Modifications](https://support.hypixel.net/hc/en-us/ar
 ## Install
 
 1. Install Fabric Loader for Minecraft 26.2.
-2. Put Fabric API and the MpFinder jar in your `mods` folder.
+2. Put Fabric API, **oωo-lib** (`0.13.1+26.2`), and the MpFinder jar in your `mods` folder.
 
 To build it yourself, install Java 25 and run `gradlew build` (`./gradlew build` on Mac or Linux). The jar is in `build/libs/`.
 
 ## Quick start
 
-1. Set your slayer levels, for example `/talis slayer zombie 7`.
-2. Run `/talis read`, then open every page of your accessory bag. Keep each page open for about a second, until you see **All pages read!**
+1. Run `/talis slayer` to set your slayer levels in the GUI (Zombie, Spider, Wolf, Enderman, Blaze, and Vampire).
+2. Run `/talis read`, then open every page of your accessory bag. Keep each page open for about a second, until you see **All pages read!**.
 3. Run `/talis` and wait for the search.
 4. Click a result to open it, then buy or craft it yourself.
 
@@ -31,13 +31,12 @@ Run `/talis read` again after you buy, craft or recombobulate something.
 
 | Command | What it does |
 | --- | --- |
-| `/talis` | Search and show results |
+| `/talis` | Search and open the results GUI |
 | `/talis read` | Scan your accessory bag again |
 | `/talis sort cheapest` | Lowest cost per MP first (default) |
 | `/talis sort highest` | Most MP per upgrade first |
-| `/talis slayer` | Show your slayer levels |
-| `/talis slayer <type> <level>` | Set a level: zombie, spider, wolf, enderman, blaze (0–9) or vampire (0–5) |
-| `/talis page <number>` | Jump to a results page |
+| `/talis slayer` | Open the slayer levels GUI |
+| `/talis slayer <type> <level>` | Set a level: zombie, spider, wolf, enderman, blaze (0-9) or vampire (0-5) |
 | `/talis reset` | Clear your saved bag |
 | `/talis debug` | Show the last menu the mod saw, for bug reports |
 
