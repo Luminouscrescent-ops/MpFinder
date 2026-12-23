@@ -62,6 +62,8 @@ Hypixel’s public API and the NotEnoughUpdates item repository.
 
 Idea, design and testing by Luminouscrescent. Code written with Claude (AI). Maintained casually.
 
+Discord: DM `Lumihimself`.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
