@@ -54,11 +54,6 @@ Run `/talis scan` again after you buy, craft or recombobulate something.
 ## Data sources
 
 Hypixel’s public API and the NotEnoughUpdates item repository.
-
-## Credits
-
-Idea, design and testing by Luminouscrescent. Code written with AI (Claude and another assistant). Maintained casually.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
