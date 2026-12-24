@@ -30,7 +30,7 @@ Run `/talis scan` again after you buy, craft or recombobulate something.
 | Command | What it does |
 | --- | --- |
 | `/talis` | Search and open the MpFinder screen |
-| `/talis scan` | Scan your accessory bag again |
+| `/talis scan` | Scan your accessory bag |
 | `/talis sort cheapest` | Lowest cost per MP first (default) |
 | `/talis sort highest` | Most MP per upgrade first |
 | `/talis slayer` | Open the slayer level screen |
