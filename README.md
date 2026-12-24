@@ -49,7 +49,6 @@ Run `/talis scan` again after you buy, craft or recombobulate something.
 
 - Only slayer requirements are checked, not collections, skills or dungeon levels.
 - Prices change quickly, so an auction may be gone when you click it.
-- Upgrade and recombobulation data can be incomplete. Check an item before spending a lot on it.
 - Open your Abiphone once so the mod can read your contact count, and again after adding contacts.
 
 ## Data sources
