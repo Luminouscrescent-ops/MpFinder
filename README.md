@@ -1,8 +1,6 @@
 
 A client-side Fabric mod for Hypixel SkyBlock (Minecraft 26.2) that finds your next Magical Power upgrades: Auction House buys, crafts and recombobulations.
 
-MpFinder never clicks, buys or opens menus for you. It reads your accessory bag while you browse it and looks up public prices.
-
 ## Disclaimer
 
 **Use MpFinder at your own risk.** It is not approved by or affiliated with Hypixel or Mojang. By using it, you accept that you are responsible for following Hypixel’s rules. Luminouscrescent is not responsible for any bans, mutes, lost items or coins, or other penalties or damage resulting from using this mod or any modified copy of it.
