@@ -3,7 +3,7 @@ A client-side Fabric mod for Hypixel SkyBlock (Minecraft 26.2) that finds your n
 
 ## Disclaimer
 
-**Use MpFinder at your own risk.** It is not approved by or affiliated with Hypixel or Mojang. By using it, you accept that you are responsible for following Hypixel’s rules. Luminouscrescent is not responsible for any bans, mutes, lost items or coins, or other penalties or damage resulting from using this mod or any modified copy of it.
+**Use MpFinder at your own risk.** It is not approved by or affiliated with Hypixel or Mojang. By using it, you accept that you are responsible for following Hypixel’s rules. Numpyss is not responsible for any bans, mutes, lost items or coins, or other penalties or damage resulting from using this mod or any modified copy of it.
 
 Read Hypixel’s [Allowed Modifications](https://support.hypixel.net/hc/en-us/articles/6472550754962/) page before using it.
 
